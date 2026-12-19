@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#161b40" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="zen" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>zen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-DY_lk5_3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B7GR5gTT.css">
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+
+    <p id="line" class="line"></p>
+
+    <header class="top ui">
+      <span class="brand">zen</span>
+      <span id="hint" class="hint"></span>
+    </header>
+
+    <footer class="bottom ui">
+      <nav id="scenes" class="scenes"></nav>
+      <div class="sound">
+        <button id="fs" class="icon" aria-label="Full screen" title="Full screen (F)">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path id="fs-icon" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg>
+        </button>
+        <button id="mute" class="icon mute" aria-label="Mute">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path id="mute-icon" d="M4 9v6h4l5 4V5L8 9H4z" /><path id="mute-wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" /></svg>
+        </button>
+        <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume" />
+      </div>
+    </footer>
+
+    <section id="intro" class="intro">
+      <h1>zen</h1>
+      <p class="sub">music that never repeats, a circle that breathes</p>
+      <button id="begin" class="begin">begin</button>
+      <p class="small">best with headphones</p>
+    </section>
+
+  </body>
+</html>

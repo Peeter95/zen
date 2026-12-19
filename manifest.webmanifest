@@ -1,0 +1,9 @@
+{
+  "name": "zen",
+  "short_name": "zen",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#161b40",
+  "theme_color": "#161b40"
+}
