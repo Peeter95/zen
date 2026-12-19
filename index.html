@@ -13,22 +13,29 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-BX_Y43Vs.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CVepUDyA.css">
+    <script type="module" crossorigin src="./assets/index-D5W1ZomH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cw82NlWt.css">
   </head>
   <body>
     <canvas id="stage"></canvas>
 
     <p id="line" class="line"></p>
+    <section id="haiku" class="haiku" aria-live="polite"></section>
 
     <header class="top ui">
       <span class="brand">zen</span>
-      <span id="hint" class="hint"></span>
+      <nav class="modes" aria-label="How to draw">
+        <button data-mode="guided" title="Connect the dots of a kanji: the ink fills in">guided</button>
+        <button data-mode="free" title="Draw anything, as big as you like">free</button>
+      </nav>
     </header>
 
     <footer class="bottom ui">
       <nav id="scenes" class="scenes"></nav>
       <div class="sound">
+        <button id="leave" class="icon" aria-label="Play when I leave the app">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" /></svg>
+        </button>
         <button id="fs" class="icon" aria-label="Full screen" title="Full screen (F)">
           <svg viewBox="0 0 24 24" width="20" height="20"><path id="fs-icon" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg>
         </button>
@@ -41,9 +48,15 @@
 
     <section id="intro" class="intro">
       <h1>zen</h1>
-      <p class="sub">music that never repeats, a circle that breathes</p>
+      <p class="sub">connect the dots, or draw freely, and listen</p>
       <button id="begin" class="begin">begin</button>
+      <div class="ask">
+        <span>when I leave the app</span>
+        <button data-leave="pause">pause</button>
+        <button data-leave="play">keep playing</button>
+      </div>
       <p class="small">best with headphones</p>
+      <p class="credit">kanji strokes: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener">KanjiVG</a>, CC BY-SA 3.0</p>
     </section>
 
   </body>
